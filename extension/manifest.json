@@ -1,0 +1,80 @@
+{
+  "manifest_version": 3,
+  "name": "Claudrix",
+  "version": "1.0.0",
+  "description": "Track Claude usage limits: session and weekly, reset countdown, context size. Export any chat to Markdown.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://claude.ai/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "src/page/protobuf.js",
+        "src/page/windows.js",
+        "src/page/connect-stream.js",
+        "src/page/sse-stream.js",
+        "src/page/hook.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "src/content/core/namespace.js",
+        "src/content/core/storage.js",
+        "src/content/lib/format.js",
+        "src/content/lib/tokens.js",
+        "src/content/data/client.js",
+        "src/content/data/plan.js",
+        "src/content/data/usage.js",
+        "src/content/data/api.js",
+        "src/content/conversation/context.js",
+        "src/content/conversation/analyze.js",
+        "src/content/export/markdown.js",
+        "src/content/export/deliver.js",
+        "src/content/export/actions.js",
+        "src/content/ui/styles/base.js",
+        "src/content/ui/styles/pill.js",
+        "src/content/ui/styles/panel.js",
+        "src/content/ui/styles/scrollbar.js",
+        "src/content/ui/views/parts.js",
+        "src/content/ui/views/pill.js",
+        "src/content/ui/views/badge.js",
+        "src/content/ui/views/panel.js",
+        "src/content/ui/composer.js",
+        "src/content/ui/position.js",
+        "src/content/ui/pointer.js",
+        "src/content/ui/widget.js",
+        "src/content/app/main.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "claudrix@c0ding-craze.github.io",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "minimum_chrome_version": "111"
+}
