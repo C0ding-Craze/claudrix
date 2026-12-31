@@ -8,7 +8,7 @@
 
 A small, movable bar for claude.ai that shows your usage, context size and cache timer.
 
-<a href="../../releases/latest"><img src="assets/download.svg" width="204" height="44" alt="Download the latest release of Claudrix"></a>
+<a href="../../releases/latest/download/claudrix-extension.zip"><img src="assets/download.svg" width="204" height="44" alt="Download the latest release of Claudrix"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/requirements-dark.svg">
@@ -55,7 +55,7 @@ When you want more room, shrink the bar to a ring that still shows both limits.
 
 ### 1. Download
 
-Get the [latest release](../../releases/latest) and unzip it.
+Get [**claudrix-extension.zip**](../../releases/latest/download/claudrix-extension.zip). Don’t use GitHub’s “Source code” downloads, which can’t be installed this way.
 
 ### 2. Add to your browser
 
@@ -64,8 +64,12 @@ Get the [latest release](../../releases/latest) and unzip it.
 <br>
 
 1. Open `chrome://extensions` or `edge://extensions`.
-2. Turn on **Developer mode**.
-3. Click **Load unpacked** and select the unzipped folder.
+2. Turn on **Developer mode** and leave it on.
+3. Drag the zip file onto the page. Don’t unzip it.
+
+The browser keeps its own copy, so you can then move or delete the zip. To update, drag the newer zip onto the same page.
+
+If dropping the zip does nothing, unzip it, click **Load unpacked** and select the folder that contains `manifest.json`. Keep that folder where it is.
 
 </details>
 
@@ -75,7 +79,7 @@ Get the [latest release](../../releases/latest) and unzip it.
 
 1. Open `about:debugging#/runtime/this-firefox`.
 2. Click **Load Temporary Add-on**.
-3. Select `manifest.json` in the unzipped folder.
+3. Select the zip file.
 
 Firefox removes temporary add-ons when it restarts.
 

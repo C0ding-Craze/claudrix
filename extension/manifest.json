@@ -2,6 +2,7 @@
   "manifest_version": 3,
   "name": "Claudrix",
   "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuj4Mr5AZjWoc8NnDCXoci5nOxT/rTl93QR7mW8Cfqa8rTjRM3tT3W4+OJ7J9Y/2E3BQmB2OzjjlTkLQrW3RcL7+YyCvrAmUCkm1EyQk9maLo2fg4Kh8EIaromZ4TCV9DHQSClF8EDLJtO0jqOQ/NRKQA2csMYEvSyaO6KpeA5PxSH5hj2HGDLMYRoFKsmsAlsCZXp1WfCTsWxONYoc+V7pYIeqObEBFGfRHMYL+3dUZsFrWQZj1NcHqvBOjL1Qu8xz60sBhnqZcn0PU3WO9n6CL3pByg6/6/6DHsFsZSg0DC5Xw8cJZvbY1RMs7QN/vpfovjcf0FOFQqdkS5AoobcwIDAQAB",
   "description": "Track Claude usage limits: session and weekly, reset countdown, context size. Export any chat to Markdown.",
   "permissions": [
     "storage"
